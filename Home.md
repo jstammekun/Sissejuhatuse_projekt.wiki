@@ -1,0 +1,25 @@
+# GrindCore
+
+
+## Projekti eesmärk ja ülesehitus
+Meie projekti eesmärk on luua veebileht, mis aitab sportlastel, kes tegelevad tennise, kickboxi või __3.sport__ luua endale treeningkavasid ning õppida tervisliku toitumise kohta.
+
+Projekt koosneb kolmest veebilehest. Pealehel on sissejuhatav tekst 3 spordiala kohta ning tervisliku toitumise kohta. Sealt saab linkidega edasi toitumise lehele ja treeningkavade lehele. Toitumise lehelt saab infot selle kohta, kuidas tuleks süüa, et oma lihaseid arendada ning tervist hoida. Treeningkavade lehelt saab leida infot spordiala põhiselt, mis harjutusi teha, et arendada edasi spetsiifiilise oskuseid või üldist füüsist.
+
+## Tehniline teostus
+
+Iga leht saab oma HTML ja CSS faili. Pildite kausta jagavad kõik kolm omavahel. Loodud on lisa branch "dev", kus me teeme kõik testimised ja seejärel valmis kujul pushime originaal branchi.
+
+
+## Ajakava
+
+16.10.25 - Tutvumine, töö normide paika panek, hindamissüsteemiga tutvumine, esialgse plaani kokku panek ja rollide jagamine.
+
+24.10.25 - 1.koosolek, et lihvida paar segaseks jäänud kohta idees ja uurida, kui palju keegi on tegelenud.
+
+* Dev branch olemas
+* Algsed failid loodud ja väikene baas lisatud
+* Liikmed on õppinud HTML-i juurde
+* Uus koosolek kokkulepitud ja pealehe edasiarendamine
+
+28.10.25 - 2.koosolek
