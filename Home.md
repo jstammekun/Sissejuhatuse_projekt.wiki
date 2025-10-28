@@ -22,4 +22,10 @@ Iga leht saab oma HTML ja CSS faili. Pildite kausta jagavad kõik kolm omavahel.
 * Liikmed on õppinud HTML-i juurde
 * Uus koosolek kokkulepitud ja pealehe edasiarendamine
 
-28.10.25 - 2.koosolek
+28.10.25 - 2.koosolek, ülesannete edasi jaotus ning tegevuskava.
+
+* Enrico tegeleb pealehe edasi arendamisega ning välimuselt ilusamaks tegemisega.
+* Jan tegeleb toitumise vahelehe arendamisega, lisab lehele sisu ning teeb välimuse korda. Lisaks lisab ka lehele AI chatboti, mille abil toitumisalaseid soovitusi anda.
+* Ain lisab treeningkava vahelehele JS abil nupud, millega saab erinevate treeningkavade vahel valida.
+
+11.11.25 - 3. koosolek, teha kiire ülevaade, kuidas arendamine edeneb.
