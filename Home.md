@@ -10,6 +10,22 @@ Projekt koosneb kolmest veebilehest. Pealehel on sissejuhatav tekst 3 spordiala 
 
 Iga leht saab oma HTML ja CSS faili. Pildite kausta jagavad kõik kolm omavahel. Loodud on lisa branch "dev", kus me teeme kõik testimised ja seejärel valmis kujul pushime originaal branchi.
 
+## Liikmed
+
+Jan Sebastian Tammekun, Ain Tamm, Enrico Kiin
+
+## Töö tegemise normid
+
+* On kohal rühma kohtumistel.
+* Osaleb aktiivselt rühma aruteludes.
+* Teeb oma osa tööst.
+* Toetab realistliku ajakava ja strateegia loomist.
+* On paindlik ja valmis oma plaane muutma.
+* On avatud tagasisidele ja parandusettepanekutele.
+* On kursis tehtud tööde ja tähtaegadega.
+* Aitab kaasa õiglasele tööjaotusele.
+* Hoiab rühma tuju üleval.
+* Pakub välja häid ideid ja lahendusi.
 
 ## Ajakava
 
