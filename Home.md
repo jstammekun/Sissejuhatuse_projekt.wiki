@@ -48,4 +48,12 @@ Jan Sebastian Tammekun, Ain Tamm, Enrico Kiin
 
 * Vaatasime üle lehekülgede sisu ja ülesehituse.
 * Panime paika viimased viimistlused lehtedele (kõik vaatavad üle oma koodi, et seal ei oleks erroreid ning kommenteerivad oma koodi, et see oleks lihtsamini arusaadav).
-* Täpsustasime viimased kuupäevad, millal esitame oma rühmaga lehe ja laeme selle ka üles. 
+* Täpsustasime viimased kuupäevad, millal esitame oma rühmaga lehe ja laeme selle ka üles.
+ 
+24.11.25 - 4. koosolek, lõplikud täiendused.
+
+* Tegime kiire kokkuvõtte ja jagasime välja lõplikud ülesanded ja kohustused.
+* Ain lisab oma lehe javascript failile kommentaarid ja täiendab treeningkavade lehe sisu.
+* Jan paneb veebilehe kodukausta üles.
+* Enrico kontrollib koodi validaatoriga üle ja vajadusel teeb parandusi.
+* Iga liige testib kõigi lehtede funktsionaalsust (lingid, nupud, navigatsioon, stiil, responsiveness).
