@@ -45,3 +45,7 @@ Jan Sebastian Tammekun, Ain Tamm, Enrico Kiin
 * Ain lisab treeningkava vahelehele JS abil nupud, millega saab erinevate treeningkavade vahel valida.
 
 11.11.25 - 3. koosolek, teha kiire ülevaade, kuidas arendamine edeneb.
+
+* Vaatasime üle lehekülgede sisu ja ülesehituse.
+* Panime paika viimased viimistlused lehtedele (kõik vaatavad üle oma koodi, et seal ei oleks erroreid ning kommenteerivad oma koodi, et see oleks lihtsamini arusaadav).
+* Täpsustasime viimased kuupäevad, millal esitame oma rühmaga lehe ja laeme selle ka üles. 
