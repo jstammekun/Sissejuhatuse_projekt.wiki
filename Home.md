@@ -2,7 +2,7 @@
 
 
 ## Projekti eesmärk ja ülesehitus
-Meie projekti eesmärk on luua veebileht, mis aitab sportlastel, kes tegelevad tennise, kickboxi või __3.sport__ luua endale treeningkavasid ning õppida tervisliku toitumise kohta.
+Meie projekti eesmärk on luua veebileht, mis aitab sportlastel, kes tegelevad tennise, kickboxi või jalgpalliga luua endale treeningkavasid ning õppida tervisliku toitumise kohta.
 
 Projekt koosneb kolmest veebilehest. Pealehel on sissejuhatav tekst 3 spordiala kohta ning tervisliku toitumise kohta. Sealt saab linkidega edasi toitumise lehele ja treeningkavade lehele. Toitumise lehelt saab infot selle kohta, kuidas tuleks süüa, et oma lihaseid arendada ning tervist hoida. Treeningkavade lehelt saab leida infot spordiala põhiselt, mis harjutusi teha, et arendada edasi spetsiifiilise oskuseid või üldist füüsist.
 
